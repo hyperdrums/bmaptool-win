@@ -1,0 +1,17 @@
+[package]
+name = "bmaptool-win"
+version = "0.1.0"
+edition = "2024"
+description = "bmap v2.0 / SHA-256 aware disk image writer for Windows (CLI + GUI)"
+license = "MIT"
+repository = "https://github.com/hyperdrums/bmaptool-win"
+
+[dependencies]
+clap = { version = "4", features = ["derive"] }
+eframe = "0.38.0"
+rfd = "0.18.0"
+roxmltree = "0.21"
+serde = { version = "1.0.229", features = ["derive"] }
+serde_json = "1.0.154"
+sha2 = "0.10"
+
